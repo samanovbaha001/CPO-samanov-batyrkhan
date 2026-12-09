@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d0b14">
+  <meta name="description" content="Dota 2 статистикасы, ойыншылар, кейіпкерлер және матчтар базасы.">
+  <title>RiftMetrics — Dota 2 статистикасы</title>
+  <link rel="icon" href="./assets/rift.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/hero.webp" as="image">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./hero-names.js"></script>
+  <script defer src="./hero-stats.js"></script>
+  <script defer src="./season.js"></script>
+  <script defer src="./esports.js"></script>
+  <script defer src="./i18n.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Мазмұнға өту</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#overview" aria-label="RiftMetrics — басты бет">
+        <img src="./assets/rift.svg" width="35" height="35" alt="">
+        <span>Rift<span>Metrics</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Негізгі мәзір">
+        <a href="#overview" data-nav="overview">Шолу</a>
+        <a href="#heroes" data-nav="heroes">Кейіпкерлер</a>
+        <a href="#players" data-nav="players">Ойыншылар</a>
+        <a href="#matches" data-nav="matches">Матчтар</a>
+        <a href="#rankings" data-nav="rankings">Рейтинг</a>
+        <a href="#events" data-nav="events">Оқиғалар</a>
+      </nav>
+      <button class="search-trigger" type="button" data-action="search" aria-label="Сайттан іздеу">
+        <span data-icon="search"></span><span class="search-label">Сайттан іздеу</span><kbd>Ctrl K</kbd>
+      </button>
+      <select class="select language-select" id="site-language" aria-label="Тіл" title="Қазақша · Русский · English">
+        <option value="kk" lang="kk">Қазақша</option>
+        <option value="ru" lang="ru">Русский</option>
+        <option value="en" lang="en">English</option>
+      </select>
+    </div>
+  </header>
+  <main class="shell main" id="main" tabindex="-1"></main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="brand footer-brand" href="#overview">
+        <img src="./assets/rift.svg" width="26" height="26" alt=""><span>Rift<span>Metrics</span></span>
+      </a>
+      <span>Dota 2 жанкүйерлерінің жобасы</span>
+      <a href="https://www.opendota.com/" target="_blank" rel="noopener">Ашық профильдер · OpenDota</a>
+    </div>
+  </footer>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <div class="dialog-frame">
+      <button class="icon-button dialog-close" type="button" data-action="close" aria-label="Терезені жабу" data-icon="x"></button>
+      <div id="dialog-content"></div>
+    </div>
+  </dialog>
+  <div id="toast" class="toast" role="status"></div>
+  <noscript>Каталог пен статистиканы көру үшін JavaScript-ті қосыңыз.</noscript>
+</body>
+</html>
